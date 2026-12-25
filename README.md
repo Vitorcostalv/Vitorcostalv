@@ -1,10 +1,30 @@
 # Vitor Costa
 
-**Dev Full Stack · São Paulo, BR**
+**Desenvolvedor Full Stack · São Paulo, BR**
 
-Sou o Vitor. Trabalho com Java e Spring Boot no back-end e React e TypeScript no front-end. Gosto de construir APIs e interfaces que resolvem problemas reais e de explorar IA aplicada nos meus projetos.
+Java e Spring Boot no back-end, React e TypeScript no front-end. APIs, dados e IA aplicada.
 
 [Portfólio](https://port-mu-tawny.vercel.app) · [LinkedIn](https://www.linkedin.com/in/vitorcostalv/) · [Currículo](https://port-mu-tawny.vercel.app/assets/Curriculo_Vitor__FullStack.pdf) · [E-mail](mailto:VitorCostalv@proton.me)
+
+## Stack principal
+
+| Área | Tecnologias |
+| :--- | :--- |
+| **Back-end** | Java · Spring Boot · Node.js · REST · WebSocket |
+| **Front-end** | React · TypeScript · JavaScript · Next.js |
+| **Dados** | SQL · PostgreSQL · MySQL · Oracle |
+| **Testes** | JUnit · Cypress · Jasmine · Vitest · Playwright |
+| **Ferramentas** | Git · Docker · Linux |
+| **IA aplicada** | RAG · MCP · integração com LLMs |
+
+<details>
+<summary>Outras tecnologias e estudos</summary>
+
+- **Linguagens:** Python · Go
+- **Web:** Vue.js · Tailwind CSS · NestJS
+- **Cloud:** AWS (EC2, S3, Lambda, CloudFormation)
+
+</details>
 
 <p align="center">
   <picture>
@@ -13,24 +33,8 @@ Sou o Vitor. Trabalho com Java e Spring Boot no back-end e React e TypeScript no
   </picture>
 </p>
 
-## Stack principal
-
-| | |
-| :--- | :--- |
-| **Linguagens** | Java · TypeScript · JavaScript · Python · SQL |
-| **Back-end** | Spring Boot · Node.js · APIs REST |
-| **Front-end** | React · Next.js |
-| **Dados** | PostgreSQL · MySQL · Oracle |
-| **Testes** | Cypress · Jasmine · Vitest · Playwright |
-
 <details>
-<summary>Ver mais tecnologias</summary>
-
-- **Web e back-end:** Go · Vue.js · Tailwind CSS · NestJS
-- **Ferramentas e cloud:** Git · Linux · AWS CloudFormation
-- **IA aplicada:** RAG · MCP · integração com LLMs
-
-</details>
+<summary>Explorar o setor estelar</summary>
 
 <p align="center">
   <picture>
@@ -45,3 +49,5 @@ Sou o Vitor. Trabalho com Java e Spring Boot no back-end e React e TypeScript no
     <img src="https://raw.githubusercontent.com/Vitorcostalv/Vitorcostalv/main/assets/sector-07-loop.gif" width="100%" alt="Radar do Setor 07: duas esquadras orbitam um planeta anelado.">
   </picture>
 </p>
+
+</details>
